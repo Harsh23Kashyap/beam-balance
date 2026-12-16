@@ -1,0 +1,13 @@
+# Beam Balance — an inspection bench for candidate votes
+
+Question first: does counting duplicate hypotheses as extra votes help or hurt? Show the complete held-out primary and the first-hypothesis control before any invented application illustration. No outcome selected for the design; figures bind to the terminal summaries after validation.
+
+Use an editorial lab composition: porcelain #f5f6f7, deep blue-slate #293d4b, muted blue #45677c, neutral rules #c7d1d7. A five-lane vote/multiplicity drawing is the identifying feature. No generic dashboard card grid, ornamental gradient, neon, fabricated data or vague superiority headline. 4/8px grid, system sans, tabular numbers,44pxcontrols, visible highcontrastfocus; short defaultreading and researchdetailsdisclosed. Phone onecolumn, desktop twopanels. Motion is finite, click-triggered and stops on change, visibility and offscreen; static state remains available and reducedmotion respected.
+
+Two useful tasks, distinctly labelled:
+1. Inspect a saved held-out row numerically: choose an index, see five-candidate distance matrix, distinct-vote membership, all four selected indices and reference error counts. All26687rows available without republishing source transcripts. Numericrowprojections fetchedinboundedshards withhashchecks. Download areviewmemo/recordwithstrongcontrols, notesandlimits.
+2. Rerank five locally entered hypotheses using the same reference-blind medoid contracts. Start from a separately authored example, clearly labelled. Calculate in browser only; no upload, speech model, reference or predicted accuracy. Cap each candidate at200tokens; malformed/emptyinput blocks calculation. Show first/multiset/distinct/rankweighted selections and vote scores, plus explanatory SVG. Authored examples illustrate mechanics, never measured child-speech outcomes.
+
+Research charts show bothdev/testoverallcontrols,duplicatevsunique-onlycohorts,alluniquecountbinsandreference-awareoraclecoverage. Do not invent speaker/age/source-domain groups from missing metadata. No student assessment or disfluency accuracy claim. Notes are local with clear/Undo, storagefailurefallback andactualexportreadback. Missing/tampered evidence blocks saved-review/export with Retry, neverzero. Local reranker remains visiblyseparate from savedstudy.
+
+Protected scientific data must be unchanged. Preserve first failures and negative results. Explicit manualreader/realdevice/motion/contrast/performancegaps ratherthan fakeaudit scores. ExactpublicheadCI/Pages/artifact/local/hostedbodyproof andnativehostedcontrols before published_verified. No outreach.

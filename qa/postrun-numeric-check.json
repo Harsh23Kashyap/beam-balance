@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "rows": 48084,
+  "cohort_summaries_checked": 16,
+  "arithmetic": "Decimal45 independent from original aggregate.py",
+  "unique_only_selection_identity_checked": true,
+  "dominant_rank_weight_control_equals_first_checked": true,
+  "filtered_and_full_oracle_denominators_checked": true
+}

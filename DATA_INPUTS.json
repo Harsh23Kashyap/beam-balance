@@ -1,0 +1,32 @@
+{
+  "reference_head": "2fcf8a3a27623d4f590561a184e6c41dd88fa5b3",
+  "files": {
+    "dev": {
+      "url": "https://raw.githubusercontent.com/balaji1312/CHSER/2fcf8a3a27623d4f590561a184e6c41dd88fa5b3/dataset/dev/hyp.json",
+      "bytes": 8088826,
+      "sha256": "5e31ab67f6b6d16da2f1abe6b7b2326436bf5de40531b1a6a6c0bd0dfe978c5b",
+      "rows": 21397,
+      "first_record_keys": [
+        "input",
+        "output"
+      ],
+      "first_record_hypothesis_count": 5,
+      "first_record_reference_word_count": 6
+    },
+    "test": {
+      "url": "https://raw.githubusercontent.com/balaji1312/CHSER/2fcf8a3a27623d4f590561a184e6c41dd88fa5b3/dataset/test/hyp.json",
+      "bytes": 9702862,
+      "sha256": "0ffdeaea059871e9bd5245639152946f353fddebd78197f5841d6e9ecc3c3f4b",
+      "rows": 26687,
+      "first_record_keys": [
+        "input",
+        "output"
+      ],
+      "first_record_hypothesis_count": 5,
+      "first_record_reference_word_count": 26
+    }
+  },
+  "source_text_redistribution": false,
+  "outcomes_computed": false,
+  "scope": "Downloaded public data for local numerical analysis. No explicit repository license identified; no source data/code/weights will be republished, and no transcripts will be sent to model APIs."
+}

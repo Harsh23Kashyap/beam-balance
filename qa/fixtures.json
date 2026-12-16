@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "authored_distance_pairs": 961,
+  "authored_candidate_lists": 7776,
+  "duplicate_choice_changes": 2564,
+  "tampered_numeric_distance_rejected": true,
+  "oracle_zero_overlap_denominator_checked": true,
+  "malformed_inputs_rejected": 3,
+  "authored_resource_rows": 1000,
+  "authored_resource_seconds": 0.2616332079996937,
+  "released_source_outcomes_computed": false
+}

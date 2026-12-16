@@ -1,0 +1,5 @@
+sources/
+_site/
+__pycache__/
+fresh-results/
+.DS_Store

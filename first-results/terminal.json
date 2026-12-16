@@ -1,0 +1,13 @@
+{
+  "state": "complete",
+  "dev_rows": 21397,
+  "test_rows": 26687,
+  "finished_utc": "2026-12-16T03:55:31Z",
+  "files": {
+    "started.json": "a326e3c491cda3c1d42e52cda41246f5eb2854b3d77e06a6b61307107d8f9307",
+    "dev-records.jsonl.gz": "4e1ecf4ceaa2b5509823d43b5c95a5d8dd017fbaf6dee2230f444aa6683b56cf",
+    "test-records.jsonl.gz": "fb15345035b364a7a5360dc979865be8347a83a1ec70d9224300c106adcbf78a",
+    "dev-summary.json": "60ed680b5cd979e8bcef8462a3d3f2549b088049a0d468d0adf38dce756346cf",
+    "test-summary.json": "61393cebed51db855ae2b108efc6c00abc943bda43f3f2c92bcfaa80fc4d2675"
+  }
+}

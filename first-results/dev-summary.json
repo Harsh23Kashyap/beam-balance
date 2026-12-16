@@ -1,0 +1,406 @@
+{
+  "overall": {
+    "rows": 21397,
+    "reference_words": 259189,
+    "arms": {
+      "first": {
+        "edit_count": 74959,
+        "corpus_wer_percent": 28.92059462400025,
+        "mean_utterance_error_rate": 0.3648531703143833,
+        "exact_match_rows": 5780
+      },
+      "multiset_medoid": {
+        "edit_count": 60686,
+        "corpus_wer_percent": 23.41380228327591,
+        "mean_utterance_error_rate": 0.2904721976115897,
+        "exact_match_rows": 6171
+      },
+      "distinct_medoid": {
+        "edit_count": 60073,
+        "corpus_wer_percent": 23.17729533274946,
+        "mean_utterance_error_rate": 0.2836916910816681,
+        "exact_match_rows": 6515
+      },
+      "rank_weighted_medoid": {
+        "edit_count": 74959,
+        "corpus_wer_percent": 28.92059462400025,
+        "mean_utterance_error_rate": 0.3648531703143833,
+        "exact_match_rows": 5780
+      }
+    },
+    "comparisons": {
+      "first": {
+        "edit_difference": -14886,
+        "wer_difference_pp": -5.7432992912507865,
+        "gains": 6685,
+        "losses": 2400,
+        "ties": 12312,
+        "changed_index": 10785
+      },
+      "multiset_medoid": {
+        "edit_difference": -613,
+        "wer_difference_pp": -0.23650695052644982,
+        "gains": 486,
+        "losses": 98,
+        "ties": 20813,
+        "changed_index": 620
+      }
+    }
+  },
+  "duplicate_rows": {
+    "rows": 2376,
+    "reference_words": 13312,
+    "arms": {
+      "first": {
+        "edit_count": 1109,
+        "corpus_wer_percent": 8.330829326923077,
+        "mean_utterance_error_rate": 0.09551641033923254,
+        "exact_match_rows": 1763
+      },
+      "multiset_medoid": {
+        "edit_count": 1629,
+        "corpus_wer_percent": 12.237079326923077,
+        "mean_utterance_error_rate": 0.14975130096952066,
+        "exact_match_rows": 1449
+      },
+      "distinct_medoid": {
+        "edit_count": 1016,
+        "corpus_wer_percent": 7.632211538461538,
+        "mean_utterance_error_rate": 0.08868964346921193,
+        "exact_match_rows": 1793
+      },
+      "rank_weighted_medoid": {
+        "edit_count": 1109,
+        "corpus_wer_percent": 8.330829326923077,
+        "mean_utterance_error_rate": 0.09551641033923254,
+        "exact_match_rows": 1763
+      }
+    },
+    "comparisons": {
+      "first": {
+        "edit_difference": -93,
+        "wer_difference_pp": -0.6986177884615384,
+        "gains": 186,
+        "losses": 123,
+        "ties": 2067,
+        "changed_index": 331
+      },
+      "multiset_medoid": {
+        "edit_difference": -613,
+        "wer_difference_pp": -4.604867788461538,
+        "gains": 486,
+        "losses": 98,
+        "ties": 1792,
+        "changed_index": 620
+      }
+    }
+  },
+  "unique_only_rows": {
+    "rows": 19021,
+    "reference_words": 245877,
+    "arms": {
+      "first": {
+        "edit_count": 73850,
+        "corpus_wer_percent": 30.035342874689377,
+        "mean_utterance_error_rate": 0.39849725536253844,
+        "exact_match_rows": 4017
+      },
+      "multiset_medoid": {
+        "edit_count": 59057,
+        "corpus_wer_percent": 24.018920029120252,
+        "mean_utterance_error_rate": 0.3080502876395355,
+        "exact_match_rows": 4722
+      },
+      "distinct_medoid": {
+        "edit_count": 59057,
+        "corpus_wer_percent": 24.018920029120252,
+        "mean_utterance_error_rate": 0.3080502876395355,
+        "exact_match_rows": 4722
+      },
+      "rank_weighted_medoid": {
+        "edit_count": 73850,
+        "corpus_wer_percent": 30.035342874689377,
+        "mean_utterance_error_rate": 0.39849725536253844,
+        "exact_match_rows": 4017
+      }
+    },
+    "comparisons": {
+      "first": {
+        "edit_difference": -14793,
+        "wer_difference_pp": -6.016422845569126,
+        "gains": 6499,
+        "losses": 2277,
+        "ties": 10245,
+        "changed_index": 10454
+      },
+      "multiset_medoid": {
+        "edit_difference": 0,
+        "wer_difference_pp": 0.0,
+        "gains": 0,
+        "losses": 0,
+        "ties": 19021,
+        "changed_index": 0
+      }
+    }
+  },
+  "unique_count_bins": {
+    "1": {
+      "rows": 141,
+      "reference_words": 647,
+      "arms": {
+        "first": {
+          "edit_count": 15,
+          "corpus_wer_percent": 2.3183925811437405,
+          "mean_utterance_error_rate": 0.029013539651837523,
+          "exact_match_rows": 130
+        },
+        "multiset_medoid": {
+          "edit_count": 15,
+          "corpus_wer_percent": 2.3183925811437405,
+          "mean_utterance_error_rate": 0.029013539651837523,
+          "exact_match_rows": 130
+        },
+        "distinct_medoid": {
+          "edit_count": 15,
+          "corpus_wer_percent": 2.3183925811437405,
+          "mean_utterance_error_rate": 0.029013539651837523,
+          "exact_match_rows": 130
+        },
+        "rank_weighted_medoid": {
+          "edit_count": 15,
+          "corpus_wer_percent": 2.3183925811437405,
+          "mean_utterance_error_rate": 0.029013539651837523,
+          "exact_match_rows": 130
+        }
+      },
+      "comparisons": {
+        "first": {
+          "edit_difference": 0,
+          "wer_difference_pp": 0.0,
+          "gains": 0,
+          "losses": 0,
+          "ties": 141,
+          "changed_index": 0
+        },
+        "multiset_medoid": {
+          "edit_difference": 0,
+          "wer_difference_pp": 0.0,
+          "gains": 0,
+          "losses": 0,
+          "ties": 141,
+          "changed_index": 0
+        }
+      }
+    },
+    "2": {
+      "rows": 393,
+      "reference_words": 1996,
+      "arms": {
+        "first": {
+          "edit_count": 88,
+          "corpus_wer_percent": 4.408817635270541,
+          "mean_utterance_error_rate": 0.05667705915797519,
+          "exact_match_rows": 332
+        },
+        "multiset_medoid": {
+          "edit_count": 348,
+          "corpus_wer_percent": 17.43486973947896,
+          "mean_utterance_error_rate": 0.21163974560921128,
+          "exact_match_rows": 197
+        },
+        "distinct_medoid": {
+          "edit_count": 88,
+          "corpus_wer_percent": 4.408817635270541,
+          "mean_utterance_error_rate": 0.05667705915797519,
+          "exact_match_rows": 332
+        },
+        "rank_weighted_medoid": {
+          "edit_count": 88,
+          "corpus_wer_percent": 4.408817635270541,
+          "mean_utterance_error_rate": 0.05667705915797519,
+          "exact_match_rows": 332
+        }
+      },
+      "comparisons": {
+        "first": {
+          "edit_difference": 0,
+          "wer_difference_pp": 0.0,
+          "gains": 0,
+          "losses": 0,
+          "ties": 393,
+          "changed_index": 0
+        },
+        "multiset_medoid": {
+          "edit_difference": -260,
+          "wer_difference_pp": -13.026052104208416,
+          "gains": 159,
+          "losses": 15,
+          "ties": 219,
+          "changed_index": 175
+        }
+      }
+    },
+    "3": {
+      "rows": 653,
+      "reference_words": 3523,
+      "arms": {
+        "first": {
+          "edit_count": 260,
+          "corpus_wer_percent": 7.380073800738008,
+          "mean_utterance_error_rate": 0.07595982083166737,
+          "exact_match_rows": 515
+        },
+        "multiset_medoid": {
+          "edit_count": 570,
+          "corpus_wer_percent": 16.1793925631564,
+          "mean_utterance_error_rate": 0.1898933541181869,
+          "exact_match_rows": 348
+        },
+        "distinct_medoid": {
+          "edit_count": 284,
+          "corpus_wer_percent": 8.061311382344593,
+          "mean_utterance_error_rate": 0.08542219782850072,
+          "exact_match_rows": 505
+        },
+        "rank_weighted_medoid": {
+          "edit_count": 260,
+          "corpus_wer_percent": 7.380073800738008,
+          "mean_utterance_error_rate": 0.07595982083166737,
+          "exact_match_rows": 515
+        }
+      },
+      "comparisons": {
+        "first": {
+          "edit_difference": 24,
+          "wer_difference_pp": 0.6812375816065853,
+          "gains": 40,
+          "losses": 50,
+          "ties": 563,
+          "changed_index": 92
+        },
+        "multiset_medoid": {
+          "edit_difference": -286,
+          "wer_difference_pp": -8.118081180811808,
+          "gains": 202,
+          "losses": 10,
+          "ties": 441,
+          "changed_index": 220
+        }
+      }
+    },
+    "4": {
+      "rows": 1189,
+      "reference_words": 7146,
+      "arms": {
+        "first": {
+          "edit_count": 746,
+          "corpus_wer_percent": 10.43940666106913,
+          "mean_utterance_error_rate": 0.12698085334141665,
+          "exact_match_rows": 786
+        },
+        "multiset_medoid": {
+          "edit_count": 696,
+          "corpus_wer_percent": 9.739714525608733,
+          "mean_utterance_error_rate": 0.12156720079821355,
+          "exact_match_rows": 774
+        },
+        "distinct_medoid": {
+          "edit_count": 629,
+          "corpus_wer_percent": 8.802127064091799,
+          "mean_utterance_error_rate": 0.1081420558123156,
+          "exact_match_rows": 826
+        },
+        "rank_weighted_medoid": {
+          "edit_count": 746,
+          "corpus_wer_percent": 10.43940666106913,
+          "mean_utterance_error_rate": 0.12698085334141665,
+          "exact_match_rows": 786
+        }
+      },
+      "comparisons": {
+        "first": {
+          "edit_difference": -117,
+          "wer_difference_pp": -1.63727959697733,
+          "gains": 146,
+          "losses": 73,
+          "ties": 970,
+          "changed_index": 239
+        },
+        "multiset_medoid": {
+          "edit_difference": -67,
+          "wer_difference_pp": -0.9375874615169325,
+          "gains": 125,
+          "losses": 73,
+          "ties": 991,
+          "changed_index": 225
+        }
+      }
+    },
+    "5": {
+      "rows": 19021,
+      "reference_words": 245877,
+      "arms": {
+        "first": {
+          "edit_count": 73850,
+          "corpus_wer_percent": 30.035342874689377,
+          "mean_utterance_error_rate": 0.39849725536253844,
+          "exact_match_rows": 4017
+        },
+        "multiset_medoid": {
+          "edit_count": 59057,
+          "corpus_wer_percent": 24.018920029120252,
+          "mean_utterance_error_rate": 0.3080502876395355,
+          "exact_match_rows": 4722
+        },
+        "distinct_medoid": {
+          "edit_count": 59057,
+          "corpus_wer_percent": 24.018920029120252,
+          "mean_utterance_error_rate": 0.3080502876395355,
+          "exact_match_rows": 4722
+        },
+        "rank_weighted_medoid": {
+          "edit_count": 73850,
+          "corpus_wer_percent": 30.035342874689377,
+          "mean_utterance_error_rate": 0.39849725536253844,
+          "exact_match_rows": 4017
+        }
+      },
+      "comparisons": {
+        "first": {
+          "edit_difference": -14793,
+          "wer_difference_pp": -6.016422845569126,
+          "gains": 6499,
+          "losses": 2277,
+          "ties": 10245,
+          "changed_index": 10454
+        },
+        "multiset_medoid": {
+          "edit_difference": 0,
+          "wer_difference_pp": 0.0,
+          "gains": 0,
+          "losses": 0,
+          "ties": 19021,
+          "changed_index": 0
+        }
+      }
+    }
+  },
+  "oracles": {
+    "nbest_edit_count": 42993,
+    "nbest_wer_percent": 16.587509500789,
+    "compositional_all_records": {
+      "rows": 21397,
+      "reference_words": 259189,
+      "missing_tokens": 22336,
+      "wer_percent": 8.617649668774524
+    },
+    "source_code_like_nonempty_filter": {
+      "rows": 20946,
+      "reference_words": 257844,
+      "missing_tokens": 20991,
+      "wer_percent": 8.14096895797459
+    },
+    "zero_overlap_rows": 451,
+    "scope": "Reference-aware, order-free union-multiset oracle; not an implemented speech decoder or proof of paper methodology."
+  }
+}

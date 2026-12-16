@@ -1,0 +1,16 @@
+{
+  "frozen_utc": "2026-12-16T03:55:17.273618+00:00",
+  "released_dev_test_policy_outcomes_computed": false,
+  "files": {
+    "PROTOCOL.md": "f0d15e43f3d5c081d24c5bd6e81a4045214179501a019e4fb49e3f751d35041a",
+    "SOURCE_INTAKE.json": "4693ca9092858391c8d6df321be8be2a5c63a051f5d0d86d0ae27eed8ab0a01b",
+    "SOURCE_READING.md": "ede6200c572a65a2009cf1cc73ba874a6f04308f88ecad737e9faad2f8af5bad",
+    "DATA_INPUTS.json": "e5203994d090d659a5fde162ad0727c004556725058383147ede8cdfb3145e85",
+    "methods.py": "cda8c47be63df8886dad1c756830ddc084f3ffe94c3cf6a7c73c42c9fdbf6278",
+    "aggregate.py": "b7b4db7b375cdaaacb70d0e1280af54966ae1d44f325a89a6f5c0dcab0db0b12",
+    "study.py": "63252de483edfea4944c515cc09e6a44ad0d01dabd51d36b7f39f459191f866c",
+    "verify.py": "2d8d2378a3fe5315d20e18e02d7e767facfb15e890e8a48b9089d1dbbeac245f",
+    "fixtures.py": "4f19d89e4e99727d19b90e7d9cdde10fd0c2dac4a5613669d0636735734d0a58",
+    "qa/fixtures.json": "4291add1e4377b895ef8ce0734b945217eb234570d689be1a5bb03ce46541243"
+  }
+}

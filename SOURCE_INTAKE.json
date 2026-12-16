@@ -1,0 +1,59 @@
+{
+  "name": "Abeer Alwan",
+  "role": "Professor, UCLA ECE; official page title observed",
+  "official_source": "https://www.ee.ucla.edu/abeer-alwan/",
+  "checked": "2026-12-16",
+  "original294_fullname_or_surname_matches": [],
+  "prior181_fullname_or_surname_matches": [],
+  "scope": "Additional ECE fit, not proof of CS-program advising or present availability",
+  "paper": "https://www.isca-archive.org/interspeech_2025/balajishankar25_interspeech.pdf",
+  "paper_sha256": "90415e1d635fa623cb761604c0e889418daf65548791bc62e0c74c79220af0bb",
+  "paper_full_read": true,
+  "reference_repository": "https://github.com/balaji1312/CHSER",
+  "reference_head": "2fcf8a3a27623d4f590561a184e6c41dd88fa5b3",
+  "dataset_or_code_license": "No LICENSE/COPYING/terms path in pinned recursive tree; README provides citation but no express license. Read-only local numerical study, no redistribution of code/data/weights. No legal permission claim.",
+  "new_mail_sent": false,
+  "paper_text_read_to_EOF": true,
+  "paper_layout_lines": 398,
+  "paper_pages": 5,
+  "reading_ranges": [
+    [
+      1,
+      150
+    ],
+    [
+      151,
+      280
+    ],
+    [
+      281,
+      398
+    ]
+  ],
+  "tables_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "figures_visually_inspected": [
+    1,
+    2,
+    3
+  ],
+  "visual_pages": [
+    2,
+    3,
+    4
+  ],
+  "reference_reviewed_paths": [
+    "README.md",
+    ".gitattributes",
+    "code/analysis/compute_comp_wer.py",
+    "code/dataset_gen/gen_data.py",
+    "code/gensec/t5/config/flan_t5_large_lora_infer.yaml",
+    "code/gensec/t5/infer_flanec_lora.py"
+  ]
+}

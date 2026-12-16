@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "rows_checked": 48084,
+  "distance_matrices_checked": 48084,
+  "reference_blind_runner_imported": false,
+  "scope": "Independent full-matrix edit DP, choices, repeats, oracle counts and integer primary aggregates. No source audio, learned corrector, speaker inference or paper-table reproduction."
+}
