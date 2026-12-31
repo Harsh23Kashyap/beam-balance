@@ -453,18 +453,20 @@ function download(ext, text, type) {
   $("export-status").textContent =
     "Download requested with controls, source hashes and limits.";
 }
-async function load() {
+async function load(retrying = false) {
+  const retry = $("retry");
+  if (retry.getAttribute("aria-disabled") === "true") return;
+  if (retrying) retry.setAttribute("aria-disabled", "true");
   const epoch = ++overviewEpoch,
     requested = hasLoaded
       ? Number($("case-number").value) - 1
       : new URL(location.href).searchParams.has("row")
         ? Number(new URL(location.href).searchParams.get("row")) - 1
         : 0;
-  const retryFocused = document.activeElement === $("retry");
   serial++;
   setDataReady(false);
   shardCache.clear();
-  $("retry").hidden = true;
+  if (!retrying) retry.hidden = true;
   $("status").textContent = "Loading saved evidence…";
   try {
     const result = await checked("evidence.json", evidenceHash);
@@ -490,20 +492,16 @@ async function load() {
     $("status").textContent =
       "26,687 test rows · 21,397 development rows · numerical evidence verified.";
     await openCase(requested);
-    if (
-      retryFocused &&
-      document.activeElement === document.body &&
-      epoch === overviewEpoch
-    )
-      $("case-number").focus();
+    if (document.activeElement === retry) $("case-number").focus({ preventScroll: true });
+    retry.hidden = true;
   } catch (e) {
     if (epoch !== overviewEpoch) return;
     setDataReady(false);
     $("retry").hidden = false;
     $("status").textContent =
       e.message + " Retry before reviewing or downloading saved evidence.";
-    if (retryFocused && document.activeElement === document.body)
-      $("retry").focus();
+  } finally {
+    if (retrying) retry.removeAttribute("aria-disabled");
   }
 }
 function bindControls() {
@@ -594,7 +592,7 @@ function bindControls() {
       "text/markdown",
     );
   };
-  $("retry").onclick = load;
+  $("retry").onclick = () => load(true);
 }
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) stop();
